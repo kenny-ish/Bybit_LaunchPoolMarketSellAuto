@@ -3,7 +3,6 @@ import time
 import winsound
 from datetime import datetime, timedelta
 
-# Bybitの設定
 exchange = ccxt.bybit({
     'apiKey': '',
     'secret': '',
